@@ -1,0 +1,83 @@
+/* --- 1. Definição das Variáveis de Cores (Paleta SOLARIS) --- */
+:root {
+  --primary-color: #fcd53f; /* Amarelo (Ação/Destaque) */
+  --secondary-color: #545856; /* Cinza Escuro (Textos/Fundo Banner) */
+  --background-color: #b0b0b0; /* Cinza Claro (Fundo Geral) */
+  --white: #ffffff;
+}
+
+/* --- 2. Layout Principal (Tela Cheia) --- */
+.page-container {
+  display: flex;
+  min-height: 100vh; /* Altura mínima para centralizar o conteúdo */
+  align-items: center;
+  justify-content: center;
+  background: var(--background-color);
+  position: relative; /* ESSENCIAL para que o botão Voltar absoluto funcione */
+}
+
+/* --- 4. Container do Formulário (Lado Direito) --- */
+.login-form-container {
+  width: 300px; /* Largura menor para o card */
+  height: 400px; /* Altura IGUAL à do banner para alinhamento perfeito */
+
+  background: var(--white);
+  padding: 30px;
+  border-radius: 0 8px 8px 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.login-form-container h2 {
+  color: var(--secondary-color);
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* --- 5. Estilos de Input e Botão --- */
+.form-group {
+  display: grid;
+  gap: 15px;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px; /* Tamanho compacto */
+  border: 1px solid var(--secondary-color);
+  border-radius: 4px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-group button {
+  padding: 12px;
+  background: var(--primary-color);
+  color: var(--secondary-color);
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.form-group button:hover {
+  background-color: #e0b435;
+}
+
+/* Links */
+.form-links {
+  display: flex;
+  justify-content: flex-end;
+  font-size: 0.9em;
+}
+
+.register-link {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9em;
+}
+
+.register-link a {
+  color: var(--primary-color);
+  font-weight: bold;
+  text-decoration: none;
+}

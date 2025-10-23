@@ -1,0 +1,17 @@
+C:\pbrsi-20242-p5-tiast-19155101-solaris-main\src\solaris\src\main\java\com\puc\solaris\controller\EstadoController.java
+C:\pbrsi-20242-p5-tiast-19155101-solaris-main\src\solaris\src\main\java\com\puc\solaris\controller\UsuarioController.java
+C:\pbrsi-20242-p5-tiast-19155101-solaris-main\src\solaris\src\main\java\com\puc\solaris\core\configuration\security\SecurityConfig.java
+C:\pbrsi-20242-p5-tiast-19155101-solaris-main\src\solaris\src\main\java\com\puc\solaris\domain\estado\mapper\EstadoMapper.java
+C:\pbrsi-20242-p5-tiast-19155101-solaris-main\src\solaris\src\main\java\com\puc\solaris\domain\estado\model\EstadoDTO.java
+C:\pbrsi-20242-p5-tiast-19155101-solaris-main\src\solaris\src\main\java\com\puc\solaris\domain\estado\service\EstadoService.java
+C:\pbrsi-20242-p5-tiast-19155101-solaris-main\src\solaris\src\main\java\com\puc\solaris\domain\estado\service\impl\EstadoServiceImpl.java
+C:\pbrsi-20242-p5-tiast-19155101-solaris-main\src\solaris\src\main\java\com\puc\solaris\domain\usuario\mapper\UsuarioMapper.java
+C:\pbrsi-20242-p5-tiast-19155101-solaris-main\src\solaris\src\main\java\com\puc\solaris\domain\usuario\model\LoginDTO.java
+C:\pbrsi-20242-p5-tiast-19155101-solaris-main\src\solaris\src\main\java\com\puc\solaris\domain\usuario\model\UsuarioDTO.java
+C:\pbrsi-20242-p5-tiast-19155101-solaris-main\src\solaris\src\main\java\com\puc\solaris\domain\usuario\service\impl\UsuarioServiceImpl.java
+C:\pbrsi-20242-p5-tiast-19155101-solaris-main\src\solaris\src\main\java\com\puc\solaris\domain\usuario\service\UsuarioService.java
+C:\pbrsi-20242-p5-tiast-19155101-solaris-main\src\solaris\src\main\java\com\puc\solaris\infrastructure\entity\Estado.java
+C:\pbrsi-20242-p5-tiast-19155101-solaris-main\src\solaris\src\main\java\com\puc\solaris\infrastructure\entity\Usuario.java
+C:\pbrsi-20242-p5-tiast-19155101-solaris-main\src\solaris\src\main\java\com\puc\solaris\infrastructure\repository\EstadoRepository.java
+C:\pbrsi-20242-p5-tiast-19155101-solaris-main\src\solaris\src\main\java\com\puc\solaris\infrastructure\repository\UsuarioRepository.java
+C:\pbrsi-20242-p5-tiast-19155101-solaris-main\src\solaris\src\main\java\com\puc\solaris\SolarisApplication.java

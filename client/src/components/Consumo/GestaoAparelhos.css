@@ -1,0 +1,244 @@
+.gestao-aparelhos-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.gestao-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.gestao-header h1 {
+  color: #545856;
+  margin-bottom: 10px;
+}
+
+.gestao-header p {
+  color: #666;
+  font-size: 0.95em;
+}
+
+.gestao-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.btn-adicionar {
+  background-color: #fcd53f;
+  color: #545856;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-adicionar:hover {
+  background-color: #e5c038;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-aparelho {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.form-aparelho h3 {
+  color: #545856;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #545856;
+  font-weight: 500;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1em;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #fcd53f;
+}
+
+.btn-salvar {
+  background-color: #545856;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-salvar:hover {
+  background-color: #3d3f3d;
+}
+
+.lista-aparelhos {
+  margin-top: 30px;
+}
+
+.lista-aparelhos h2 {
+  color: #545856;
+  margin-bottom: 20px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  color: #666;
+}
+
+.empty-state p {
+  margin: 10px 0;
+}
+
+.aparelhos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.aparelho-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.aparelho-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.aparelho-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #fcd53f;
+}
+
+.aparelho-header h3 {
+  color: #545856;
+  margin: 0;
+  font-size: 1.1em;
+}
+
+.btn-remover {
+  background: none;
+  border: none;
+  color: #999;
+  font-size: 1.5em;
+  cursor: pointer;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.btn-remover:hover {
+  background-color: #fee;
+  color: #c33;
+}
+
+.aparelho-info p {
+  margin: 8px 0;
+  color: #666;
+  font-size: 0.95em;
+}
+
+.aparelho-info p.custo {
+  color: #545856;
+  font-size: 1.05em;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #eee;
+}
+
+.resumo-total {
+  margin-top: 40px;
+  background: linear-gradient(135deg, #fcd53f 0%, #e5c038 100%);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.resumo-total h2 {
+  color: #545856;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.resumo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.resumo-item {
+  background: white;
+  padding: 20px;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.resumo-label {
+  color: #666;
+  font-size: 0.9em;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.resumo-valor {
+  color: #545856;
+  font-size: 1.8em;
+  font-weight: bold;
+}
+
+.custo-destaque {
+  color: #2d7a2d;
+}
+
+@media (max-width: 768px) {
+  .aparelhos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .resumo-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,111 @@
+/* --- 1. Definição das Variáveis de Cores (Paleta SOLARIS) --- */
+:root {
+  --primary-color: #fcd53f; /* Amarelo (Ação/Destaque) */
+  --secondary-color: #545856; /* Cinza Escuro (Textos/Fundo Banner) */
+  --background-color: #ffffff; /* Cinza Claro (Fundo Geral) */
+  --white: #ffffff;
+}
+body,
+html {
+  background-color: #ffffff !important;
+  margin: 0;
+  padding: 0;
+}
+.page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #ffffff !important; /* garante fundo branco da tela */
+  position: relative;
+}
+
+/* Card principal (banner + formulário) */
+.login-card {
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--white);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Lado esquerdo */
+.login-banner {
+  background-color: var(--primary-color) !important; /* fundo amarelo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 40px;
+}
+
+.login-banner img {
+  width: 80%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Lado direito */
+.login-form-container {
+  background: var(--white);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-width: 350px;
+}
+
+.login-form-container h2 {
+  color: var(--primary-color);
+  margin-bottom: 25px;
+}
+
+.form-group {
+  display: grid;
+  gap: 15px;
+  width: 100%;
+}
+
+.form-group input {
+  padding: 10px;
+  border: 1px solid var(--secondary-color);
+  border-radius: 4px;
+}
+
+.form-group button {
+  padding: 12px;
+  background: var(--secondary-color);
+  color: var(--primary-color);
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: 0.2s;
+}
+
+.form-group button:hover {
+  background: #f0c735;
+}
+
+/* Links */
+.form-links {
+  display: flex;
+  justify-content: flex-end;
+  font-size: 0.9em;
+}
+
+.form-links a,
+.register-link a {
+  color: var(--secondary-color);
+  text-decoration: none;
+}
+
+.register-link {
+  margin-top: 20px;
+  font-size: 0.9em;
+}
+
+.register-link a {
+  color: var(--primary-color);
+  font-weight: bold;
+}
